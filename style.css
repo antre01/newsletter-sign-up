@@ -1,0 +1,312 @@
+:root {
+  --red: hsl(4, 100%, 67%);
+  --blue-dark: hsl(234, 29%, 20%);
+  --blue-light: hsl(235, 18%, 26%);
+  --grey: hsl(0, 0%,58%);
+  --white: hsl(0, 0%, 100%);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+}
+
+html {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width: 100%;
+  max-width: 1440px;
+  background-color: var(--blue-light);
+  background-size: 100%;
+}
+
+img {
+  height: 100%;
+}
+
+.main-container {
+  display: fixed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  padding: 25px 25px 25px 65px;
+  background-color: var(--white);
+  height: 600px;
+  width: 900px;
+  border-radius: 30px;
+}
+
+.left-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.left-section h1,
+.thanks-container h1 {
+  font-size: 55px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--blue-dark);
+}
+
+.left-section p,
+.thanks-container p {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--blue-dark);
+}
+
+.left-section ul {
+  display: flex;
+  justify-content: space-around;
+  gap: 10px;
+  flex-direction: column;
+}
+
+.left-section li {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 15px;
+  list-style: none;
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--blue-dark);
+}
+
+.input-section {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.input-info {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.input-title {
+  color: var(--blue-dark);
+}
+
+.input-error-message,
+.input-error-message-mobile {
+  color: var(--red);
+  display: none;
+}
+
+.input-section h3 {
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+input {
+  width: 100%;
+  background-color: transparent;
+  border: solid 1px var(--grey);
+  border-radius: 6px;
+  padding-block: 1rem;
+  padding-left: 1rem;
+  margin-bottom: 25px;
+  cursor: pointer;
+}
+
+button {
+  border: none;
+  border-radius: 6px;
+  background-color: var(--blue-dark);
+  color: var(--white);
+  width: 100%;
+  padding-block: 1rem;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.button-hover {
+  transition: all ease-in-out 0.3s;
+}
+
+.button-hover:hover {
+  background-image: linear-gradient(to right, rgb(255, 60, 89), rgb(255, 97, 53));
+  box-shadow: 10px 10px 30px 10px hsla(4, 100%, 67%, 0.3);
+}
+
+.right-section {
+  height: 100%;
+}
+
+.thanks-container-main {
+  display: none;
+}
+
+.thanks-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: flex-start;
+  padding-block: 25px;
+  padding-inline: 60px;
+  background-color: var(--white);
+  height: 500px;
+  width: 500px;
+  border-radius: 30px;
+}
+
+.thanks-container img {
+  height: 50px;
+}
+
+.button-div {
+  width: 100%;
+  margin-top: 5px;
+}
+
+.mobile-main-container {
+  display: none;
+}
+
+.mobile-thanks-container-main {
+  display: none;
+}
+
+/* MOBILE INTERFACE STYLES */
+
+/*MOBILE SUBSCRIBE CARD*/
+@media only screen and (max-width: 600px) {
+  .main-container {
+    display: none;
+  }
+
+  .mobile-main-container {
+    display: flex;
+    flex-direction: column;
+    width: 100vw;
+    height: 100vh;
+    background-color: var(--white);
+  }
+
+  .mobile-main-container img {
+    display: flex;
+    justify-content: flex-start;
+    width: 100%;
+    top: 0;
+  }
+
+  .mobile-bottom-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    top: 295px;
+    padding: 40px 25px;
+    width: 100%;
+    height: 100%;
+  }
+
+  .mobile-bottom-container h1 {
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--blue-dark);
+    margin-bottom: 30px;
+  }
+
+  .mobile-bottom-container p {
+    color: var(--blue-dark);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    margin-bottom: 30px;
+  }
+
+  .mobile-bottom-container ul {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .mobile-bottom-container li {
+    list-style: none;
+    display: flex;
+    justify-content: flex-start;
+    gap: 15px; 
+    flex-direction: row;
+    align-items: flex-start;
+    line-height: 1.5;
+    color: var(--blue-dark);
+  }
+
+  .mobile-bottom-container img {
+    height: 20px;
+    width: 20px;
+  }
+
+  .mobile-input-section h3 {
+    font-size: 12px;
+    margin-bottom: 6px;
+  }
+
+  /*MOBILE THANKS CARD*/
+  .mobile-thanks-container-main {
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    background-color: var(--white);
+    width: 100vw;
+    height: 100vh;
+    top: 0;
+    padding: 40px 25px;
+  }
+
+  .mobile-thanks-container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+
+  .mobile-thanks-container img {
+    height: 55px;
+    margin-top: 110px;
+  }
+
+  .mobile-thanks-container h1 {
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--blue-dark);
+    margin-top: 32px;
+  }
+
+  .mobile-thanks-container p {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--blue-dark);
+    margin-top: 30px;
+  }
+}
+
+
+

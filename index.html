@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  
+  <title>Newsletter sign-up form with success message</title>
+</head>
+<body>
+<!--SUBSCRIBE CARD-->
+  <div class="main-container">
+    <div class="left-section">
+      <h1>Stay updated!</h1>
+      <p>Join 60,000+ product managers receiving monthly updates on:</p>
+      <ul>
+        <li><img src="assets/images/icon-list.svg" alt="checkmark icon">Product discovery and building what matters</li>
+        <li><img src="assets/images/icon-list.svg" alt="checkmark icon">Measuring to ensure updates are a success</li>
+        <li><img src="assets/images/icon-list.svg" alt="checkmark icon">And much more!</li>
+      </ul>
+      <div class="input-section">
+        <div class="input-info">
+          <h3 class="input-title">Email address</h3>
+          <h3 class="input-error-message">Valid email required</h3>
+        </div>
+          <input type="email" class="email" placeholder="email@company.com">
+          <button onclick="
+            validateEmail()
+          " class="button-hover">Subscribe to monthly newsletter</button>
+      </div>   
+    </div>
+    <div class="right-section">
+      <picture>
+        <img class="desktop-image" src="assets/images/illustration-sign-up-desktop.svg" alt="">
+      </picture>
+    </div>
+  </div>
+<!--THANKS CARD-->
+  <div class="thanks-container-main">
+    <div class="thanks-container">
+      <img src="assets/images/icon-success.svg" alt="succes checkmark icon">
+      <h1>Thanks for <br> subscribing!</h1>
+      <p class="thank-you-message"></p>
+      <div class="button-div">
+        <button onclick="
+          messageDismiss();
+          " class="button-hover">Dismiss message</button>
+      </div>
+    </div>
+  </div>
+  <!--MOBILE SUBSCRIBE CARD-->
+  <div class="mobile-main-container">
+    <div class="mobile-image">
+      <img src="assets/images/illustration-sign-up-mobile.svg" alt="">
+    </div>
+    <div class="mobile-bottom-container">
+      <div>
+        <h1>Stay updated!</h1>
+        <p>Join 60,000+ product managers receiving monthly updates on:</p>
+        <ul>
+          <li><img src="assets/images/icon-list.svg" alt="checkmark icon">Product discovery and building what matters</li>
+          <li><img src="assets/images/icon-list.svg" alt="checkmark icon">Measuring to ensure updates are a success</li>
+          <li><img src="assets/images/icon-list.svg" alt="checkmark icon">And much more!</li>
+        </ul>
+      </div>
+      <div class="mobile-input-section">
+        <div class="input-info">
+          <h3 class="input-title">Email adress</h3>
+          <h3 class="input-error-message-mobile">Valid email required</h3>
+        </div>
+          <input class="email-mobile" placeholder="email@company.com">
+          <button onclick="
+          validateEmailMobile();
+        ">Subscribe to monthly newsletter</button>
+        
+      </div>
+    </div>
+  </div>
+<!--MOBILE THANKS CARD-->
+  <div class="mobile-thanks-container-main">
+    <div class="mobile-thanks-container">
+      <div>
+        <img src="assets/images/icon-success.svg" alt="succes checkmark icon">
+        <h1>Thanks for <br> subscribing!</h1>
+        <p class="thank-you-message-mobile"></p>
+      </div>
+      <div class="button-div">
+        <button onclick="
+          messageDismissMobile();
+          " class="button-hover">Dismiss message</button>
+      </div>
+    </div>
+  </div>
+<script src="main.js"></script>
+</body>
+</html>
